@@ -6,7 +6,7 @@ import Home from "./pages/Home";
 import Courses from "./pages/Courses";
 import Register from "./pages/Register";
 import MyCourses from "./pages/MyCourses";
-
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -22,6 +22,7 @@ function App() {
 
         <Route path="/my-courses" element={<MyCourses />} />
       </Routes>
+      <Footer/>
     </BrowserRouter>
   );
 }

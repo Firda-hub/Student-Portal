@@ -23,6 +23,7 @@ nav {
 .course-card {
   background-color: #faf9f9;
   padding: 15px;
+  padding-top: 30px;
   margin: 10px auto;
   width: 80%;
   max-width: 350px;
@@ -69,7 +70,8 @@ nav {
 }
 
 .search-input {
-    width: 350px;
+    width: 430px;
+    max-width: 90%;
     padding: 12px;
     border: 2px solid #e91e63;
     border-radius: 10px;
@@ -82,7 +84,8 @@ nav {
 
 /* Register */
 .register-container {
-  max-width: 450px;
+  width: 500px;
+  max-width: 90%;
   margin: 40px auto;
   background-color:white;
   padding: 25px;
@@ -99,7 +102,7 @@ nav {
   padding: 10px;
   margin-top: 5px;
   margin-bottom: 15px;
-  border: 2px solid #ccc;
+  border: 2px solid #fdb8e3;
   border-radius: 6px;
   box-sizing: border-box;
   outline: none;
@@ -134,6 +137,17 @@ nav {
     font-weight: bold;
 }
 
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group select {
+  width: 100%;
+  
+}
+
 /* MyCourses */
 .my-courses-container{
   text-align: center;
@@ -141,14 +155,16 @@ nav {
 }
 
 .my-courses-container h2 {
-  color: #5a2d4d;
+  font-size: 1.7rem;
+  font-weight: bold;
+  color:#333;
   margin-bottom: 20px;
 }
 
 .student-card {
   background: white;
   border-radius: 15px;
-  width: 400px;
+  width: 480px;
   padding: 20px;
   margin-bottom: 15px;
   box-shadow: 0 4px 15px rgba(0,0,0,0.1);
@@ -158,23 +174,25 @@ nav {
 
 .student-card:hover {
   transform: translateY(-3px);
+   box-shadow:0 10px 20px rgba(0,0,0,.15);
 }
 .student-card h3 {
   margin-top: 0;
 }
 
 .delete-btn {
-  background: #ff4d6d;
+  background: #dc3545;
   color: white;
   border: none;
-  padding: 8px 16px;
-  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 15px;
+  border-radius: 8px;
   cursor: pointer;
   margin-top: 10px;
 }
 
 .delete-btn:hover {
-  background: #e63956;
+  background:#b02a37;
 }
 
 .empty-message {
@@ -191,24 +209,28 @@ nav {
 }
 
 .home-container h1 {
-  font-size: 2.5rem;
-  margin-bottom: 20px;
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  margin-top: 5px;
+  margin-bottom: 15px;
+  line-height: 1.1;
 }
 
 .home-container p {
   max-width: 800px;
   margin: 0 auto;
+  margin-top: 25px;
   font-size: 18px;
-  line-height: 1.6;
+  line-height: 1.3;
 }
 
 .home-content {
   background: white;
+  width: 60%;
   max-width: 700px;
   margin: 0 auto;
   padding: 40px;
   border-radius: 20px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
 
 .home-btn {
@@ -217,8 +239,10 @@ nav {
   border: none;
   border-radius: 8px;
   color: white;
-  font-size: 16px;
   cursor: pointer;
+  padding: 14px 30px;
+ font-size: 18px;
+ font-weight: bold;
   background: linear-gradient(
     135deg,
     #7c0b38,
@@ -229,6 +253,7 @@ nav {
 
 .home-btn:hover {
    transform: translateY(-2px);
+   transition: .3s;
 }
 
 
@@ -298,4 +323,78 @@ nav {
 
 .course-btn:hover {
  transform: translateY(-2px);
+}
+
+/* Footer */
+.footer {
+  background-color: #c95d8c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+
+/* Responsiveness */
+@media (max-width: 768px) {
+
+  .course-card,
+  .student-card {
+    width: 90%;
+  }
+
+  .search-input {
+    width: 90%;
+  }
+
+  .courses-title,
+  .page-title {
+    font-size: 24px;
+  }
+
+  .home-container h1 {
+    font-size: 32px;
+  }
+
+  .home-container p {
+    font-size: 16px;
+  }
+
+
+   .navbar {
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.nav-links a {
+  font-size: 14px;
+}
+
+.home-container h1 {
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.register-container {
+  width: 90%;
+  margin: 20px auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
 }

@@ -50,44 +50,32 @@ function Register() {
     <div className="register-container">
       <h2>Student Course Registration</h2>
 
-      {successMessage && (
-    <p className="success-message">
-        {successMessage}
-    </p>
-)}
-
-     
+      {successMessage && <p className="success-message">{successMessage}</p>}
 
       <form onSubmit={handleSubmit}>
-        <div>
-          <label>Name:</label>
-          <br />
+        <div className="form-group">
+        
           <input
             className="form-input"
             type="text"
+            placeholder="Name"
             value={name}
             onChange={(e) => setName(e.target.value)}
           />
         </div>
 
-        <br />
-
-        <div>
-          <label>Email:</label>
-          <br />
+        <div className="form-group">
+  
           <input
             className="form-input"
             type="email"
+            placeholder="Enter your email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
           />
         </div>
 
-        <br />
-
-        <div>
-          <label>Course:</label>
-          <br />
+        <div className="form-group">
 
           <select
             className="form-input"

@@ -1,9 +1,8 @@
 import { useNavigate } from "react-router-dom";
 
-
 function CourseCard(props) {
   const navigate = useNavigate();
-  
+
   const handleRegister = () => {
     (navigate("/register"),
       {
@@ -24,5 +23,6 @@ function CourseCard(props) {
     </div>
   );
 }
+
 
 export default CourseCard;
