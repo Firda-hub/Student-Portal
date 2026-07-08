@@ -1,6 +1,7 @@
 body {
   font-family: Arial, sans-serif;
   margin: 0;
+  height: 100%;
   padding: 20px;
   background:
     linear-gradient(
@@ -14,6 +15,7 @@ body {
   background-repeat: no-repeat;
   
 }
+
 
 nav {
   margin-bottom: 20px;
@@ -293,7 +295,7 @@ nav {
   gap: 35px;
 }
 
-.nav-link {
+.nav-link{
   color: white;
   text-decoration: none;
   font-size: 16px;
@@ -302,8 +304,22 @@ nav {
   transition: 0.3s ease;
 }
 
+nav a.active{
+    color:#FFD54F;
+    border-bottom:2px solid #FFD54F;
+    padding-bottom:5px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
 .nav-link:hover {
   color: #ffe066;
+  transform: translateY(-2px);
 }
 
 /* CourseCard.jsx */
@@ -325,13 +341,14 @@ nav {
  transform: translateY(-2px);
 }
 
+
 /* Footer */
 .footer {
   background-color: #c95d8c;
   color: white;
   text-align: center;
   padding: 15px;
-  margin-top: 40px;
+  margin-top: 50px;
 }
 
 .footer p {

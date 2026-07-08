@@ -22,7 +22,8 @@ function App() {
 
         <Route path="/my-courses" element={<MyCourses />} />
       </Routes>
-      <Footer/>
+
+      <Footer />
     </BrowserRouter>
   );
 }

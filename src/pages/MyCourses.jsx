@@ -21,7 +21,7 @@ function MyCourses() {
 
     localStorage.setItem("registrations", JSON.stringify(updatedRegistrations));
   };
-  return (  
+  return (
     <div className="my-courses-container">
       <h2>My Registered Courses ({registrations.length}) </h2>
 
@@ -33,7 +33,12 @@ function MyCourses() {
             <h3>{student.name}</h3>
             <p>{student.email}</p>
             <p>{student.course}</p>
-            <button onClick={() => deleteRegistration(index)} className="delete-btn" >Delete</button>
+            <button
+              onClick={() => deleteRegistration(index)}
+              className="delete-btn"
+            >
+              Delete
+            </button>
           </div>
         ))
       )}

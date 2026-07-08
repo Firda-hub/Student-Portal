@@ -54,7 +54,6 @@ function Register() {
 
       <form onSubmit={handleSubmit}>
         <div className="form-group">
-        
           <input
             className="form-input"
             type="text"
@@ -65,7 +64,6 @@ function Register() {
         </div>
 
         <div className="form-group">
-  
           <input
             className="form-input"
             type="email"
@@ -76,7 +74,6 @@ function Register() {
         </div>
 
         <div className="form-group">
-
           <select
             className="form-input"
             value={course}

@@ -24,5 +24,4 @@ function CourseCard(props) {
   );
 }
 
-
 export default CourseCard;
