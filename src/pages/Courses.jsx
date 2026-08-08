@@ -5,7 +5,7 @@ function Courses() {
   const [courses] = useState([
     {
       id: 1,
-      title: "React Development",
+      title: "Frontend Development",
       duration: "8 Weeks",
     },
     {
@@ -20,7 +20,7 @@ function Courses() {
     },
     {
       id: 4,
-      title: "Mobile App Development",
+      title: "Data Analytics",
       duration: "12 Weeks",
     },
   ]);

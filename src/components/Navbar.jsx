@@ -11,6 +11,12 @@ function Navbar() {
         <NavLink className="nav-link" to="/" end>
           Home
         </NavLink>
+        <NavLink className="nav-link" to="/signup">
+          Signup
+        </NavLink>
+        <NavLink className="nav-link" to="/login">
+          Login
+        </NavLink>
         <NavLink className="nav-link" to="/courses">
           Courses
         </NavLink>
@@ -20,6 +26,7 @@ function Navbar() {
         <NavLink className="nav-link" to="/my-courses">
           My Courses
         </NavLink>
+        
       </div>
     </nav>
   );

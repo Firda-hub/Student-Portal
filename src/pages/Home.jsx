@@ -13,7 +13,7 @@ function Home() {
           manage their registrations easily.
         </p>
 
-        <button className="home-btn" onClick={() => navigate("/register")}>
+        <button className="home-btn" onClick={() => navigate("/signup")}>
           Get Started
         </button>
       </div>
